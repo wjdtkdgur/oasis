@@ -59,6 +59,7 @@
 
 ## 🧱 와이어프레임 개요
 
+<img width="1024" height="1536" alt="Image" src="https://github.com/user-attachments/assets/8677258e-f30c-4267-a9bc-6541a571d5e5" />
 
 **1️⃣ 메인 페이지**
 - 상단: OWCS KOREA 로고 및 메뉴바  
