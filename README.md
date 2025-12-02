@@ -1,5 +1,4 @@
-# 🕹️ OWCS KOREA TEAM ROSTER PROJECT
-
+# 업로드 파일 에니메이션 없는 파일 백업 사진들어있는버젼
 ## 📖 프로젝트 개요
 이 웹페이지는 **2025 오버워치 챔피언스 코리아 (OWCS KOREA)** 에 참가한 **스폰서 팀 4개 팀 (Crazy Raccoon, T1, Team Falcons, ZETA DIVISION)** 의 정보를 제공합니다.  
 각 팀의 로고를 클릭하면 해당 팀의 **선수 로스터, 대회 성적, 주요 통계** 등을 확인할 수 있습니다.
